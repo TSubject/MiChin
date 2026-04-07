@@ -14,8 +14,8 @@ build/
 *.spec
 
 # debug scripts
-debug_*.py
-test_*.py
+# debug_*.py
+# test_*.py
 
 # runtime outputs
 results.json
