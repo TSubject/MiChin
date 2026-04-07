@@ -1,0 +1,21 @@
+*.pyc
+*.ipynb
+.vscode 
+__pycache__
+.ipynb_checkpoints
+auth_cookie*
+
+# ignore downloaded replays (16 hex numbers)
+[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]
+
+# build outputs
+dist/
+build/
+*.spec
+
+# debug scripts
+debug_*.py
+test_*.py
+
+# runtime outputs
+results.json
